@@ -12,9 +12,10 @@ doi: "https://doi.org/10.1177/0361198120985233"
 status: "Published"
 category: "Automated Vehicles"
 subcategory: "CDA for Work Zone"
-code: ""
-ppt: ""
-video: ""
+code: "https://github.com/xbhu/AV-WorkZoneCDA-testing/tree/main"
+ppt: "https://github.com/xbhu/AV-WorkZoneCDA-testing/blob/main/ATMA%20Field%20Testing_TRR%202021%20slides.pdf"
+PDFdownload: "https://github.com/xbhu/AV-WorkZoneCDA-testing/blob/main/ATMA%20Field%20Testing_TRR%20paper%202021.pdf"
+video: "https://www.youtube.com/watch?v=O1Vrhn0wct8"
 zh: ""
 ---
 
@@ -129,7 +130,7 @@ where standard parametric tests are inappropriate.
   should factor turning geometry into their route design.
 
 ## Resources
-
+- [Powerpoint](https://github.com/xbhu/AV-WorkZoneCDA-testing/blob/main/ATMA%20Field%20Testing_TRR%202021%20slides.pdf)
 - [Paper (DOI)](https://doi.org/10.1177/0361198120985233)
-- [Paper (PDF Download)] (https://github.com/xbhu/AV-WorkZoneCDA-testing/blob/main/ATMA%20Field%20Testing_TRR%20paper%202021.pdf)
+- [Paper (PDFDownload)](https://github.com/xbhu/AV-WorkZoneCDA-testing/blob/main/ATMA%20Field%20Testing_TRR%20paper%202021.pdf)
 - [ATMA Project Overview](https://sites.psu.edu/xbhu/autonomous-truck-mounted-attenuator/)
